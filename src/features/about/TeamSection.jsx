@@ -3,7 +3,6 @@ import { motion } from "framer-motion";
 import ceo from "assets/images/Our Team/ceo.jpg";
 import ceo2 from "assets/images/Our Team/assad.jpg";
 import ceo3 from "assets/images/Our Team/yasir.jpg";
-import Abbas from "assets/images/Our Team/Abbas.jpg";
 import waseem from "assets/images/Our Team/waseem.png"; // Add Waseem's image
 
 const teamMembers = [
@@ -35,13 +34,6 @@ const teamMembers = [
     style: "border-blue-500 shadow-lg bg-gradient-to-b from-blue-100 to-white",
     textStyle: "text-blue-500",
   },
-  {
-    name: "Abbas Khan",
-    role: "Accountant",
-    image: Abbas,
-    style: "border-gray-400 shadow-md bg-gray-50",
-    textStyle: "text-gray-600",
-  },
 ];
 
 const slideInLeft = {
@@ -69,7 +61,7 @@ const TeamSection = () => {
         Our leadership team brings expertise and vision to drive success.
       </motion.p>
       
-      <div className="grid gap-8 mt-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+      <div className="grid gap-8 mt-10 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-4">
   {teamMembers.map((member, index) => (
     <motion.div
       key={index}
